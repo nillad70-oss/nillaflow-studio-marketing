@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --ivory:#FDFAF4;
+  --cream:#F5EFE0;
+  --champagne:#EDE0C4;
+  --gold:#C89B3C;
+  --gold-light:#F0D98A;
+  --gold-bg:rgba(200,155,60,.08);
+  --taupe:#8A7A6A;
+  --espresso:#2C1F14;
+  --sage:#7A9E8A;
+  --sage-bg:rgba(122,158,138,.1);
+  --muted-blue:#6A85A0;
+  --caramel:#C4845A;
+  --text-dark:#1C1410;
+  --text-mid:#4A3828;
+  --text-muted:#8A7A6A;
+  --border:rgba(200,155,60,.2);
+  --border-light:rgba(200,155,60,.1);
+}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--ivory);color:var(--text-dark);line-height:1.6;}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-track{animation:marquee 32s linear infinite;}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
+.fade-up.visible{opacity:1;transform:translateY(0);}
